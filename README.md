@@ -20,13 +20,12 @@ Sorted by order of addition. Maintainers are responsible for updating the data h
 * [Souly stuff](https://discord.gg/xpHMrX2xGT) maintained by [@SoulyVEVO](https://github.com/SoulyVEVO)
 * [TeeUnion](https://teeunion.ru) maintained by [@Sedonya](https://github.com/Sedonya)
 * [Legit Network](https://legitnetwork.xyz) maintained by [@ka3drtw](https://github.com/ka3drtw)
-* [FoxNetwork](https://discord.gg/ZH4ZuPkuK7) maintained by [@qxdFox](https://github.com/qxdFox)
 * [Pointer's Labs](https://matrix.to/#/#pointerslabs-space:matrix.org) maintained by [@Pointer31](https://github.com/pointer31)
 * [Eternal Gores](https://discord.gg/vm6vGgqRvr) maintained by [@snezhnyyy](https://github.com/snezhnyyy)
 * [MMOTee](https://discord.gg/ZwdPXkDXx9) maintained by [@Goodb1](https://github.com/Goodb1)
 * [InfiNet](https://infinet-official.github.io/InfiNet/) maintained by [@infinet-official](https://github.com/infinet-official)
 * [TeeSpace](https://teespace.ru) maintained by [@botcott](https://github.com/botcott)
-  
+
 ## Requirements
 
 * You have atleast 3 game servers
